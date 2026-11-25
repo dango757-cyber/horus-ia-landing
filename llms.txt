@@ -1,0 +1,50 @@
+# HORUS IA
+
+> HORUS IA ayuda a negocios de toda España a no perder clientes por falta de seguimiento: responder a tiempo las consultas, recuperar presupuestos pendientes, confirmar citas y conseguir que los clientes vuelvan. Trabaja con asistentes de IA que atienden por WhatsApp e Instagram y con un plan de seguimiento acordado con cada negocio, y mide los resultados.
+
+Fundador: Daniel Gómez. Desde Azuqueca de Henares (Guadalajara), para negocios de toda España.
+
+Cómo trabajamos, en tres pasos:
+
+1. Vemos dónde se pierde el cliente: cómo llegan las consultas, qué ocurre con los presupuestos y qué se queda pendiente.
+2. Ponemos el seguimiento en marcha: cuándo contactar, qué decir y quién da el siguiente paso, adaptado a la forma de trabajar del negocio.
+3. Medimos y mejoramos: propuestas que llegan a venta, citas atendidas o clientes que repiten.
+
+La web no publica precios: tras una primera llamada de 15 minutos, sin compromiso, se prepara una propuesta según las necesidades de cada negocio.
+
+Cada página HTML tiene su versión en Markdown en la misma ruta con extensión `.md` (la portada es `/index.md`). También se obtiene pidiendo cualquier página con la cabecera `Accept: text/markdown`.
+
+## Páginas principales
+
+- [Portada](https://danielo.click/index.md): problemas habituales de seguimiento, cómo trabajamos, clientes, preguntas frecuentes y contacto
+- [Reservar una llamada de 15 minutos](https://danielo.click/agenda.md): videollamada con Daniel Gómez, sin compromiso; calendario en https://cal.com/daniel-gomez-ire516/15min
+
+## Sectores
+
+- [Administradores de fincas](https://danielo.click/administradores-de-fincas.md): asistente por WhatsApp que atiende incidencias de comunidades, coordina propietarios e inquilinos y registra cada interacción
+- [Hoteles y alojamientos](https://danielo.click/hoteles-alojamientos.md): concierge digital multiidioma por WhatsApp para reservas, check-in y consultas de huéspedes
+- [Empresas de seguridad](https://danielo.click/empresas-seguridad.md): coordinación de guardias con alertas en tiempo real, partes digitales y seguimiento de incidencias
+- [Negocios locales](https://danielo.click/negocios-locales.md): asistente de WhatsApp Business que atiende consultas, muestra el catálogo y da seguimiento a cada pedido
+
+## Clientes
+
+- Administradores de Fincas Hurtado (Azuqueca de Henares): sus vecinos consultan por WhatsApp cuotas, recibos, actas e incidencias. «Ha sido un cambio radical: el despacho ha evolucionado.»
+- SM Alcalá (Alcalá de Henares), administración de fincas y gestoría: su asistente atiende a propietarios y presidentes de comunidad. «No salimos de nuestro asombro con el agente que tenemos ya en nuestro despacho. Es increíble.»
+
+## Contacto
+
+- Email: horus-ia@danielo.click
+- Teléfono: +34 661 679 002
+- Instagram: https://www.instagram.com/horus__ia/ (el asistente de HORUS IA responde por mensaje directo)
+- Formulario de contacto: https://danielo.click/#contacto
+- Reservar llamada: https://danielo.click/agenda.html
+
+## Agentes
+
+- [Skill para agentes: contactar con HORUS IA](https://danielo.click/.well-known/agent-skills/contactar-horus-ia/SKILL.md): cómo conocer los servicios y pedir una llamada o demo en nombre de una persona
+
+## Optional
+
+- [Aviso legal](https://danielo.click/aviso-legal.md)
+- [Política de privacidad](https://danielo.click/politica-privacidad.md)
+- [Política de cookies](https://danielo.click/politica-cookies.md)

@@ -1,4 +1,34 @@
+# robots.txt — danielo.click (HORUS IA)
+#
+# Content-Signal expresa cómo preferimos que se use el contenido después de
+# acceder a él (https://contentsignals.org/). Es una preferencia, no un bloqueo:
+#   search=yes    indexar y mostrar en resultados de búsqueda
+#   ai-input=yes  usar en respuestas de IA en tiempo real (RAG, citas)
+#   ai-train=no   no usar para entrenar ni ajustar modelos
+#
+# Un grupo de User-agent específico no hereda las reglas de "*", por eso cada
+# grupo repite Allow y Content-Signal.
+
+# Rastreadores y agentes de IA
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: meta-externalagent
+User-agent: Amazonbot
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+# Resto de rastreadores
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 
 Sitemap: https://danielo.click/sitemap.xml

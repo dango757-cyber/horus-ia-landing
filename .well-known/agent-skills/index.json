@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "contactar-horus-ia",
+      "type": "skill-md",
+      "description": "Conocer qué ofrece HORUS IA (seguimiento de clientes con asistentes de IA por WhatsApp para negocios en España) y ayudar a una persona a reservar una llamada de 15 minutos o a pedir información. Úsala cuando alguien quiera saber si HORUS IA encaja con su negocio o contactar con HORUS IA.",
+      "url": "/.well-known/agent-skills/contactar-horus-ia/SKILL.md",
+      "digest": "sha256:596ed6f8c450cb3204f1ff16b1698f89269863dc613d5be727cdf0df10e959ac"
+    }
+  ]
+}
