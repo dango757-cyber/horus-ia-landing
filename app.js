@@ -160,22 +160,26 @@ new IntersectionObserver(entries => {
 }, { threshold: 0.15 }).observe(brandVideo);
 
 // The CreatuAgente chat widget is the live demo. It has no public API, so the page presses its button and, when
-// there is a question, types it into the widget and presses send. Without the widget (blocked or not loaded) the
-// suggestions and the form fall back to Instagram DMs, where the same assistant answers.
-const INSTAGRAM_DM = 'https://ig.me/m/horus__ia';
-function chatWidgetButton() { return document.getElementById('ab-widget-btn'); }
-function openChat(text) {
-  const button = chatWidgetButton();
-  if (!button) return false;
+// there is a question, types it into the widget and presses send. The widget loads on its own and may be late,
+// blocked or incomplete: then the question stays in the page and the visitor is offered Instagram, where the same
+// assistant answers.
+function chatWidget() {
+  const button = document.getElementById('ab-widget-btn');
   const panel = document.getElementById('ab-widget-panel');
-  if (!panel || !panel.classList.contains('open')) button.click();
   const input = document.getElementById('ab-widget-input');
   const send = document.getElementById('ab-widget-send');
-  if (input && text) {
+  return button && panel && input && send ? { button, panel, input, send } : null;
+}
+function openChat(text) {
+  const widget = chatWidget();
+  if (!widget) return false;
+  const { button, panel, input, send } = widget;
+  if (!panel.classList.contains('open')) button.click();
+  if (text) {
     input.value = text;
     input.dispatchEvent(new Event('input', { bubbles: true }));
     window.setTimeout(() => {
-      if (send && !send.disabled) send.click();
+      if (!send.disabled) send.click();
       else input.focus();
     }, 250);
   }
@@ -183,31 +187,51 @@ function openChat(text) {
 }
 function track(name, data) { if (window.umami) window.umami.track(name, data); }
 
-document.querySelectorAll('[data-chat-text]').forEach(link => {
-  link.addEventListener('click', event => {
-    if (openChat(link.dataset.chatText)) event.preventDefault();
-  });
-});
 const composer = document.querySelector('#demo-composer');
 if (composer) {
   const field = composer.querySelector('input');
+  const fallback = document.querySelector('#demo-fallback');
+  const ask = text => {
+    const sent = openChat(text);
+    fallback.hidden = sent;
+    field.value = sent ? '' : text;
+  };
+  document.querySelectorAll('[data-chat-text]').forEach(link => {
+    link.addEventListener('click', event => {
+      event.preventDefault();
+      ask(link.dataset.chatText);
+    });
+  });
   composer.addEventListener('submit', event => {
     event.preventDefault();
     track('abrir-chat', { origen: 'escrito' });
-    if (openChat(field.value.trim())) {
-      field.value = '';
-      return;
-    }
-    window.open(INSTAGRAM_DM, '_blank', 'noopener');
+    ask(field.value.trim());
   });
+
+  // The status reads "En línea" only once the widget is really there.
+  const status = document.querySelector('#demo-status');
+  const markOnline = () => {
+    if (!chatWidget()) return false;
+    status.textContent = 'En línea';
+    status.classList.add('is-online');
+    fallback.hidden = true;
+    return true;
+  };
+  if (!markOnline()) {
+    const widgetObserver = new MutationObserver(() => { if (markOnline()) widgetObserver.disconnect(); });
+    widgetObserver.observe(document.body, { childList: true });
+  }
 }
+// 'submit' only fires when the required fields are valid, so empty clicks are not counted.
+const contactForm = document.querySelector('#contact-form');
+if (contactForm) contactForm.addEventListener('submit', () => track('enviar-formulario'));
 // The demo chat greets once when it comes into view, and the floating chat button pulses to show where it lives.
 const demoChat = document.querySelector('#demo-chat');
 if (demoChat) {
   const demoObserver = new IntersectionObserver(entries => {
     if (!entries[0].isIntersecting) return;
     demoChat.classList.add('is-in');
-    const button = chatWidgetButton();
+    const button = document.getElementById('ab-widget-btn');
     if (button) {
       button.classList.add('chat-nudge');
       button.addEventListener('animationend', () => button.classList.remove('chat-nudge'), { once: true });

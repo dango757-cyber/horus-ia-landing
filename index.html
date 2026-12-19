@@ -21,9 +21,9 @@
   <link rel="preload" href="assets/fonts/instrumentserif-regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/inter-variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="typography.css?v=bf36e9f2">
-  <link rel="stylesheet" href="styles.css?v=eafb446b">
-  <script src="app.js?v=92c05a4f" defer></script>
-  <script src="analytics.js?v=25f7f987" defer></script>
+  <link rel="stylesheet" href="styles.css?v=b8b4dd19">
+  <script src="app.js?v=800146ce" defer></script>
+  <script src="analytics.js?v=68bda9ab" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -68,11 +68,11 @@
       </div>
       <div class="hero-inner container">
         <h1 id="hero-title">Deja de perder clientes <br class="wide-break">por falta de <em>seguimiento.</em></h1>
-        <a class="hero-cta glass" href="agenda.html" data-umami-event="agendar-llamada" data-umami-event-origen="portada">
-          <span class="hero-cta-text">Reserva 15 minutos para hablar de tu negocio</span>
-          <span class="hero-cta-square" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
-        <p class="hero-support">Una consulta sin responder. Un presupuesto olvidado. Un cliente que no vuelve. Te ayudamos a retomar esas oportunidades y convertirlas en ventas, citas y clientes que repiten.</p>
+        <p class="hero-support">Tu asistente de IA responde en WhatsApp e Instagram, retoma presupuestos pendientes y confirma citas.</p>
+        <div class="hero-actions">
+          <a class="hero-button hero-button-solid" href="agenda.html" data-umami-event="agendar-llamada" data-umami-event-origen="portada">Reservar 15 min</a>
+          <a class="hero-button glass" href="#pruebalo" data-umami-event="probar-demo" data-umami-event-origen="portada">Probar el asistente</a>
+        </div>
       </div>
       <div class="hero-foot container">
         <div class="round-links">
@@ -187,7 +187,7 @@
         <div class="demo-chat glass" id="demo-chat">
           <div class="demo-chat-head">
             <span class="demo-avatar"><img src="assets/horus-eye-logo-192.png" width="30" height="24" alt=""></span>
-            <p><strong>Asistente de HORUS IA</strong><span class="demo-status">En línea</span></p>
+            <p><strong>Asistente de HORUS IA</strong><span class="demo-status" id="demo-status">Disponible en Instagram</span></p>
           </div>
           <div class="demo-thread">
             <span class="demo-typing" aria-hidden="true"><span></span><span></span><span></span></span>
@@ -198,6 +198,7 @@
             <a class="demo-chip" href="https://ig.me/m/horus__ia" target="_blank" rel="noopener" data-chat-text="Tengo una peluquería, ¿esto me sirve?" data-umami-event="abrir-chat" data-umami-event-origen="sugerencia">Tengo una peluquería, ¿me sirve?</a>
             <a class="demo-chip" href="https://ig.me/m/horus__ia" target="_blank" rel="noopener" data-chat-text="¿Cómo funcionaría con mis clientes?" data-umami-event="abrir-chat" data-umami-event-origen="sugerencia">¿Cómo funcionaría con mis clientes?</a>
           </div>
+          <p class="demo-fallback" id="demo-fallback" role="status" hidden>El chat de la web no está disponible ahora. Tu pregunta sigue en el recuadro: cópiala y <a href="https://ig.me/m/horus__ia" target="_blank" rel="noopener" data-umami-event="instagram" data-umami-event-origen="chat-no-disponible">envíala por Instagram</a>.</p>
           <form class="demo-composer" id="demo-composer" action="https://ig.me/m/horus__ia" target="_blank">
             <label class="visually-hidden" for="demo-input">Escribe tu pregunta al asistente</label>
             <input id="demo-input" type="text" placeholder="Escribe tu pregunta…" autocomplete="off" maxlength="300">
@@ -274,7 +275,7 @@
         <div class="form-field"><label for="email">Email de contacto</label><input id="email" name="email" type="email" autocomplete="email" placeholder="tu@negocio.com" required></div>
         <div class="form-field"><label for="problem">¿Qué te está pasando?</label><select id="problem" name="problema" required><option value="" selected disabled>Elige el problema que más te preocupa</option><option>Las consultas se quedan sin responder</option><option>Los presupuestos no avanzan</option><option>Los clientes no acuden a sus citas</option><option>Mis clientes no vuelven</option><option>Me cuesta organizar el seguimiento</option><option>Quiero contarte otra situación</option></select></div>
         <div class="form-field"><label for="message">Cuéntanos un poco más <span>(opcional)</span></label><textarea id="message" name="mensaje" rows="3" placeholder="Por ejemplo: enviamos presupuestos, pero no llegamos a retomarlos…"></textarea></div>
-        <button class="button-solid form-button" id="contact-submit" type="submit" data-umami-event="enviar-formulario">Quiero hablar de mi negocio <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <button class="button-solid form-button" id="contact-submit" type="submit">Quiero hablar de mi negocio <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
         <p class="form-note">Consulta cómo tratamos tus datos en la <a href="politica-privacidad.html">política de privacidad</a>.</p>
       </form>
     </section>
@@ -304,6 +305,6 @@
   </footer>
 
   <!-- Widget de CreatuAgente -->
-  <script src="https://api.creatuagente.io/widget/cmrjs1azx017ks60221uxobxw/widget-profile.js"></script>
+  <script async src="https://api.creatuagente.io/widget/cmrjs1azx017ks60221uxobxw/widget-profile.js"></script>
 </body>
 </html>

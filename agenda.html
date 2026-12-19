@@ -10,10 +10,10 @@
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="agenda.css?v=e49d8228">
+  <link rel="stylesheet" href="agenda.css?v=213d087a">
   <link rel="stylesheet" href="typography.css?v=bf36e9f2">
-  <script src="agenda.js?v=b89a8d73" defer></script>
-  <script src="analytics.js?v=25f7f987" defer></script>
+  <script src="agenda.js?v=88cfca52" defer></script>
+  <script src="analytics.js?v=68bda9ab" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -42,7 +42,11 @@
         <div class="calendar-status" id="calendar-status" role="status" aria-live="polite">
           <span class="loading-dot" aria-hidden="true"></span>
           <p id="calendar-message">Cargando los horarios disponibles…</p>
-          <button class="retry-button" id="calendar-retry" type="button" hidden>Volver a cargar</button>
+          <div class="calendar-actions" id="calendar-actions" hidden>
+            <button class="retry-button" id="calendar-retry" type="button">Volver a cargar</button>
+            <a class="open-button" href="https://cal.com/daniel-gomez-ire516/15min" target="_blank" rel="noopener noreferrer">Abrir en Cal.com <span aria-hidden="true">↗</span></a>
+            <a class="write-link" href="index.html#contacto">o escríbenos</a>
+          </div>
         </div>
         <div id="cal-booking-inline" aria-label="Calendario para reservar una llamada de 15 minutos"></div>
         <noscript><p class="noscript-note">Para ver el calendario aquí, activa JavaScript o abre el enlace de reserva que encontrarás debajo.</p></noscript>

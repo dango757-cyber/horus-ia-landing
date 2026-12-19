@@ -50,6 +50,11 @@ h2 { margin: 0; font-family: var(--font-heading, var(--font-body, Inter, Arial, 
 .calendar-status.is-delayed .loading-dot { animation: none; }
 .retry-button { background: transparent; border: 1px solid var(--blue); border-radius: 4px; color: #d7e9ff; min-height: 40px; padding: 8px 13px; font-size: 12px; cursor: pointer; }
 .retry-button:hover { background: #183a5e; }
+.calendar-actions { display: flex; flex-basis: 100%; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 14px; }
+.open-button { display: inline-flex; align-items: center; min-height: 40px; padding: 8px 15px; border-radius: 4px; background: var(--blue-bright); color: #04101f; font-size: 12px; font-weight: 600; text-decoration: none; }
+.open-button:hover { background: #8cc3ff; }
+.write-link { padding-block: 8px; color: var(--blue-bright); font-size: 12px; text-underline-offset: 4px; }
+.booking-card.is-delayed #cal-booking-inline { min-height: 0; }
 .calendar-fallback { display: flex; flex-wrap: wrap; gap: 4px 8px; justify-content: center; align-items: center; margin: 21px 0 0; color: var(--muted); font-size: 12px; line-height: 1.7; text-align: center; }
 .calendar-fallback a { color: var(--blue-bright); text-decoration-thickness: 1px; text-underline-offset: 4px; padding-block: 8px; }
 .calendar-fallback a:hover { color: #bad9ff; }

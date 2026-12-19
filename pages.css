@@ -104,6 +104,7 @@
 .tbd { border-bottom: 1px dashed rgba(207, 227, 255, .4); color: #cfe3ff; }
 .legal-table-wrap { margin: 0 0 20px; overflow-x: auto; border: 1px solid var(--line); border-radius: 16px; }
 .legal-table { width: 100%; min-width: 560px; border-collapse: collapse; font-size: 14.5px; }
+.legal-table-narrow { min-width: 0; }
 .legal-table th { padding: 14px 16px; background: rgba(120, 170, 235, .07); color: var(--text); font-weight: 600; text-align: left; }
 .legal-table td { padding: 14px 16px; border-top: 1px solid var(--line); color: #b9c8dc; line-height: 1.6; vertical-align: top; }
 

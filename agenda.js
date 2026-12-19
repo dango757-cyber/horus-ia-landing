@@ -4,6 +4,8 @@
   const status = document.querySelector('#calendar-status');
   const message = document.querySelector('#calendar-message');
   const retry = document.querySelector('#calendar-retry');
+  const actions = document.querySelector('#calendar-actions');
+  const card = document.querySelector('.booking-card');
   let ready = false;
   let timer;
 
@@ -12,20 +14,22 @@
     status.hidden = false;
     status.classList.add('is-delayed');
     message.textContent = text;
-    retry.hidden = false;
+    actions.hidden = false;
+    card.classList.add('is-delayed'); // drops the empty space reserved for the calendar
   }
 
   function calendarReady() {
     ready = true;
     window.clearTimeout(timer);
     status.hidden = true;
+    card.classList.remove('is-delayed');
     const frame = document.querySelector('#cal-booking-inline iframe');
     if (frame) frame.title = 'Reserva tu llamada de 15 minutos con HORUS IA';
   }
 
   retry.addEventListener('click', () => window.location.reload());
   timer = window.setTimeout(() => {
-    showFallback('El calendario está tardando más de lo habitual. Puedes volver a cargarlo o abrirlo con el enlace de abajo.');
+    showFallback('El calendario está tardando más de lo habitual. Puedes volver a cargarlo o abrirlo en Cal.com.');
   }, 18000);
 
   // Official Cal.com embed queue; same account and event as the existing website.
@@ -43,7 +47,7 @@
         script.async = true;
         script.onerror = () => {
           window.clearTimeout(timer);
-          showFallback('No se ha podido cargar el calendario. Puedes reintentarlo o abrirlo con el enlace de abajo.');
+          showFallback('No se ha podido cargar el calendario. Puedes reintentarlo o abrirlo en Cal.com.');
         };
         doc.head.appendChild(script);
         cal.loaded = true;
@@ -70,7 +74,7 @@
     action: 'linkFailed',
     callback: () => {
       window.clearTimeout(timer);
-      showFallback('No se ha podido mostrar la disponibilidad. Prueba de nuevo o abre el calendario con el enlace de abajo.');
+      showFallback('No se ha podido mostrar la disponibilidad. Prueba de nuevo o ábrelo en Cal.com.');
     }
   });
   calendar('on', {
