@@ -33,10 +33,8 @@ Cada página HTML tiene su versión en Markdown en la misma ruta con extensión 
 
 ## Contacto
 
-- Email: horus-ia@danielo.click
 - Teléfono: +34 661 679 002
 - Instagram: https://www.instagram.com/horus__ia/ (el asistente de HORUS IA responde por mensaje directo)
-- Formulario de contacto: https://danielo.click/#contacto
 - Reservar llamada: https://danielo.click/agenda.html
 
 ## Agentes

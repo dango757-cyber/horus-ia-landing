@@ -28,14 +28,13 @@ Elige según lo que quiera la persona:
 | Si la persona quiere… | Usa |
 |---|---|
 | Hablar ya con alguien | Reservar una videollamada de 15 minutos con Daniel Gómez: https://cal.com/daniel-gomez-ire516/15min (también en https://danielo.click/agenda.html). Llega confirmación por email. |
-| Escribir primero | Email a horus-ia@danielo.click o el formulario de https://danielo.click/#contacto |
+| Escribir primero | Mensaje directo a @horus__ia en Instagram: https://ig.me/m/horus__ia |
 | Llamar por teléfono | +34 661 679 002 |
 | Probar el asistente | Mensaje directo a @horus__ia en Instagram: https://ig.me/m/horus__ia |
 
 ## 3. Reglas al actuar en nombre de alguien
 
-- **Pide confirmación explícita antes de enviar cualquier cosa** (reserva, email o formulario): enséñale a la persona el texto y los datos exactos que vas a enviar y espera a que diga que sí.
+- **Pide confirmación explícita antes de enviar cualquier cosa** (reserva o mensaje): enséñale a la persona el texto y los datos exactos que vas a enviar y espera a que diga que sí.
 - Envía solo datos que la persona te haya dado para este fin. No añadas datos de terceros.
 - Si no puedes completar la reserva tú mismo, dale el enlace de Cal.com para que elija día y hora.
-- El formulario de contacto pide: nombre, nombre del negocio, email, el problema principal (consultas sin responder, presupuestos que no avanzan, clientes que no acuden a sus citas, clientes que no vuelven, organizar el seguimiento u otra situación) y, de forma opcional, un mensaje. Rellénalo solo en la página web; no envíes peticiones automáticas al servicio del formulario.
 - Los datos se tratan según https://danielo.click/politica-privacidad.html; enlázala si la persona pregunta.

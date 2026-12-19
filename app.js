@@ -222,9 +222,6 @@ if (composer) {
     widgetObserver.observe(document.body, { childList: true });
   }
 }
-// 'submit' only fires when the required fields are valid, so empty clicks are not counted.
-const contactForm = document.querySelector('#contact-form');
-if (contactForm) contactForm.addEventListener('submit', () => track('enviar-formulario'));
 // The demo chat greets once when it comes into view, and the floating chat button pulses to show where it lives.
 const demoChat = document.querySelector('#demo-chat');
 if (demoChat) {
