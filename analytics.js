@@ -1,5 +1,5 @@
 // Cookieless visit statistics with Umami, counted only on horus-ia.es and, until it is retired, danielo.click (local copies are ignored).
-// Clicks on elements with data-umami-event (agendar-llamada, probar-demo, abrir-chat, instagram, email, telefono)
+// Clicks on elements with data-umami-event (agendar-llamada, probar-demo, abrir-chat, instagram, email, telefono, ver-web)
 // are counted automatically. agenda.js reports completed bookings as reserva-completada.
 (() => {
   'use strict';

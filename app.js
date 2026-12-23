@@ -123,20 +123,35 @@ document.querySelectorAll('[data-scenario]').forEach(button => {
   });
 });
 
+// Website examples: each button shows its own laptop and phone. The images load when their example is first shown.
+const workButtons = document.querySelectorAll('[data-work]');
+workButtons.forEach(button => {
+  button.addEventListener('click', () => {
+    workButtons.forEach(item => {
+      const selected = item === button;
+      item.setAttribute('aria-pressed', String(selected));
+      document.querySelector(`#web-${item.dataset.work}`).classList.toggle('is-active', selected);
+    });
+  });
+});
+
 // The brand film is the hero background: it plays only while visible, with a pause control and reduced motion support.
 const brandVideo = document.querySelector('#horus-video');
 const videoToggle = document.querySelector('#video-toggle');
 const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
 let videoInView = false;
 let userPlaybackPreference = null;
+// The film downloads after the page has loaded, and only on request when the visitor saves data.
+let pageLoaded = document.readyState === 'complete';
+const savesData = Boolean(navigator.connection && navigator.connection.saveData);
 
 function updateVideoControl() {
   const playing = !brandVideo.paused;
   videoToggle.dataset.playing = String(playing);
-  videoToggle.setAttribute('aria-label', playing ? 'Pausar el vídeo de fondo' : 'Reproducir el vídeo de fondo');
+  videoToggle.setAttribute('aria-label', playing ? 'Pausar la animación de fondo' : 'Reproducir la animación de fondo');
 }
 function syncVideoPlayback() {
-  const shouldPlay = videoInView && !document.hidden && (userPlaybackPreference ?? !motionPreference.matches);
+  const shouldPlay = videoInView && !document.hidden && (userPlaybackPreference ?? (pageLoaded && !motionPreference.matches && !savesData));
   if (shouldPlay) brandVideo.play().catch(updateVideoControl);
   else brandVideo.pause();
 }
@@ -154,6 +169,10 @@ motionPreference.addEventListener('change', () => {
   syncVideoPlayback();
 });
 document.addEventListener('visibilitychange', syncVideoPlayback);
+window.addEventListener('load', () => {
+  pageLoaded = true;
+  syncVideoPlayback();
+});
 new IntersectionObserver(entries => {
   videoInView = entries[0].isIntersecting;
   syncVideoPlayback();

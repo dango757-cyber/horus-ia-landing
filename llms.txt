@@ -17,6 +17,7 @@ Cada página HTML tiene su versión en Markdown en la misma ruta con extensión 
 ## Páginas principales
 
 - [Portada](https://horus-ia.es/index.md): problemas habituales de seguimiento, cómo trabajamos, clientes, preguntas frecuentes y contacto
+- [Guía: asistente de IA para WhatsApp](https://horus-ia.es/asistente-ia-whatsapp.md): qué es, qué puede hacer, diferencias con un chatbot, cómo se pone en marcha y normas que cumplir en España
 - [Reservar una llamada de 15 minutos](https://horus-ia.es/agenda.md): videollamada con Daniel Gómez, sin compromiso; calendario en https://cal.com/daniel-gomez-ire516/15min
 
 ## Sectores

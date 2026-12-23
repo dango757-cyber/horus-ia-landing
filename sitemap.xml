@@ -2,42 +2,38 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://horus-ia.es/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://horus-ia.es/asistente-ia-whatsapp.html</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://horus-ia.es/administradores-de-fincas.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://horus-ia.es/hoteles-alojamientos.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://horus-ia.es/empresas-seguridad.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://horus-ia.es/negocios-locales.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://horus-ia.es/aviso-legal.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://horus-ia.es/politica-privacidad.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://horus-ia.es/politica-cookies.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+    <lastmod>2026-12-23</lastmod>
   </url>
 </urlset>
