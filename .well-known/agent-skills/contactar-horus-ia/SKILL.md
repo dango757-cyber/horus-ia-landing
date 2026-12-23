@@ -28,7 +28,7 @@ Elige según lo que quiera la persona:
 | Si la persona quiere… | Usa |
 |---|---|
 | Hablar ya con alguien | Reservar una videollamada de 15 minutos con Daniel Gómez: https://cal.com/daniel-gomez-ire516/15min (también en https://horus-ia.es/agenda.html). Llega confirmación por email. |
-| Escribir primero | Mensaje directo a @horus__ia en Instagram: https://ig.me/m/horus__ia |
+| Escribir primero | Email a info@horus-ia.es o mensaje directo a @horus__ia en Instagram: https://ig.me/m/horus__ia |
 | Llamar por teléfono | +34 661 679 002 |
 | Probar el asistente | Mensaje directo a @horus__ia en Instagram: https://ig.me/m/horus__ia |
 

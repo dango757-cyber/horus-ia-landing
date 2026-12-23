@@ -6,7 +6,7 @@
       "type": "skill-md",
       "description": "Conocer qué ofrece HORUS IA (seguimiento de clientes con asistentes de IA por WhatsApp para negocios en España) y ayudar a una persona a reservar una llamada de 15 minutos o a pedir información. Úsala cuando alguien quiera saber si HORUS IA encaja con su negocio o contactar con HORUS IA.",
       "url": "/.well-known/agent-skills/contactar-horus-ia/SKILL.md",
-      "digest": "sha256:6de7f53a9216a8293070b643de7e1d3d4f533cb7cb5a38deaf0d6add58a5f37d"
+      "digest": "sha256:a90e43c465b407cd9c604c1cc10676a066983255bef744fb958258d7d6f1cd34"
     }
   ]
 }
