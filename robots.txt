@@ -1,4 +1,4 @@
-# robots.txt — danielo.click (HORUS IA)
+# robots.txt — horus-ia.es (HORUS IA)
 #
 # Content-Signal expresa cómo preferimos que se use el contenido después de
 # acceder a él (https://contentsignals.org/). Es una preferencia, no un bloqueo:
@@ -31,4 +31,4 @@ User-agent: *
 Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 
-Sitemap: https://danielo.click/sitemap.xml
+Sitemap: https://horus-ia.es/sitemap.xml

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Prepara la carpeta pública de danielo.click.
+"""Prepara la carpeta pública de horus-ia.es.
 
 Uso:
   python3 tools/build-site.py --out DIR      copia los archivos públicos a DIR,
@@ -23,7 +23,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin
 
-SITE = "https://danielo.click/"
+SITE = "https://horus-ia.es/"
 ROOT = Path(__file__).resolve().parent.parent
 SKILLS_INDEX = ROOT / ".well-known" / "agent-skills" / "index.json"
 

@@ -1,4 +1,4 @@
-// Cookieless visit statistics with Umami, counted only on danielo.click (local copies are ignored).
+// Cookieless visit statistics with Umami, counted only on horus-ia.es and, until it is retired, danielo.click (local copies are ignored).
 // Clicks on elements with data-umami-event (agendar-llamada, probar-demo, abrir-chat, instagram, telefono)
 // are counted automatically. agenda.js reports completed bookings as reserva-completada.
 (() => {
@@ -9,6 +9,6 @@
   script.defer = true;
   script.src = 'https://cloud.umami.is/script.js';
   script.dataset.websiteId = WEBSITE_ID;
-  script.dataset.domains = 'danielo.click,www.danielo.click';
+  script.dataset.domains = 'horus-ia.es,www.horus-ia.es,danielo.click,www.danielo.click';
   document.head.appendChild(script);
 })();

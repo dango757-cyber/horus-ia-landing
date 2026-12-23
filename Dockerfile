@@ -1,4 +1,4 @@
-# danielo.click — imagen de producción (Easypanel → n8n / horus-landing, build: Dockerfile).
+# horus-ia.es — imagen de producción (Easypanel → n8n / horus-landing, build: Dockerfile).
 #
 # Etapa 1: copia solo los archivos públicos, genera un .md por cada .html
 #          y comprueba los sha256 de /.well-known/agent-skills/index.json.

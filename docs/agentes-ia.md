@@ -1,4 +1,4 @@
-# danielo.click para agentes de IA
+# horus-ia.es para agentes de IA
 
 Cambios del 25-11-2026. Nada de esto altera el diseño, el texto visible ni el SEO.
 
@@ -7,7 +7,7 @@ Cambios del 25-11-2026. Nada de esto altera el diseño, el texto visible ni el S
 | Archivo | Para qué |
 |---|---|
 | `Dockerfile` | Build en Easypanel (tipo **Dockerfile**). Etapa 1: `tools/build-site.py` copia solo lo público y genera un `.md` por página. Etapa 2: nginx 1.30 + `nginx -t`. |
-| `nginx/default.conf` | Redirección 301 de www a `danielo.click`, negociación `Accept: text/markdown`, `Vary: Accept`, cabeceras `Link` en la portada, `Cache-Control: no-cache` en HTML/MD y bloqueo de `/.git` y demás archivos ocultos. |
+| `nginx/default.conf` | Redirección 301 de www y del dominio anterior (`danielo.click`) a `horus-ia.es`, negociación `Accept: text/markdown`, `Vary: Accept`, cabeceras `Link` en la portada, `Cache-Control: no-cache` en HTML/MD y bloqueo de `/.git` y demás archivos ocultos. |
 | `tools/build-site.py` | Convierte HTML a Markdown y comprueba los sha256 de las skills. `--skills` recalcula los digest; `--check` solo verifica. |
 | `robots.txt` | Grupos para bots de IA + `Content-Signal: search=yes, ai-input=yes, ai-train=no`. |
 | `llms.txt` | Resumen de la web para agentes, hecho a mano con el contenido real. |
